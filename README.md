@@ -8,6 +8,10 @@ An interactive educational web application for learning and visualizing Ukkonen'
 
 No installation required. Open the application directly in your browser.
 
+## Preview
+
+![Ukkonen Visualizer Screenshot](assets/screenshot.png)
+
 ## Overview
 
 Ukkonen's algorithm constructs a suffix tree in linear time under standard constant-time edge lookup assumptions.
