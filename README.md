@@ -2,6 +2,12 @@
 
 An interactive educational web application for learning and visualizing Ukkonen's suffix tree construction algorithm step by step.
 
+## Live Demo
+
+[Launch Ukkonen Visualizer](https://yovell1.github.io/ukkonen-visualizer/)
+
+No installation required. Open the application directly in your browser.
+
 ## Overview
 
 Ukkonen's algorithm constructs a suffix tree in linear time under standard constant-time edge lookup assumptions.
